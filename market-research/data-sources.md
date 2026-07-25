@@ -49,6 +49,7 @@ A curated list of data sources to prioritize when conducting market research. Or
 - **TechCrunch** — Global tech and startup news
 - **The Ken** — Deep-dive Indian business journalism
 - **Morning Context** — Indian tech and business analysis
+- **Substack** - Relevant blogs by authors with high following
 
 ## Tier 4: Directional Only (Use with Caution)
 
